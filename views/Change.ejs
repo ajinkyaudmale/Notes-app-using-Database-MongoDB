@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update User Name</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 h-screen flex justify-center items-center">
+
+    <div class="bg-white shadow-lg rounded-xl p-8 w-full max-w-md">
+        <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">Update User</h1>
+
+        <form action="/update/:<%= user %>" method="POST" class="space-y-5">
+
+            <!-- Current Name -->
+            <div>
+                <label class="block text-gray-700 font-semibold mb-2">Current Name</label>
+                <input type="text" name="currentName" value="<%= user %>" readonly
+                    class="w-full p-3 border border-gray-300 rounded-lg bg-gray-100 text-gray-700" />
+            </div>
+
+            <!-- New Name -->
+            <div>
+                <label class="block text-gray-700 font-semibold mb-2">New Name</label>
+                <input type="text" name="newName" placeholder="Enter new name" required
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none text-gray-700" />
+            </div>
+
+            <!-- Submit Button -->
+            <div class="flex justify-center">
+                <button type="submit"
+                    class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition duration-200">
+                    Submit
+                </button>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
